@@ -89,7 +89,14 @@ export const profile = {
     }
   ],
   certificates: [
-     {
+    {
+      title: "Diploma Análise e Desenvolvimento de Sistema",
+      issuer: "Graduação",
+      type: "png",
+      fileUrl: "certificados/RVDD",
+      credentialUrl: "#",
+    }, 
+    {
       title: "Trilha Analise de Dados e IA",
       issuer: "Curso complementar",
       type: "png",
