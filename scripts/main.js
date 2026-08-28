@@ -239,9 +239,14 @@ function isImageFile(url) {
 function renderCertificates() {
   if (!certificatesGrid) return;
   certificatesGrid.innerHTML = profile.certificates
-    .map((certificate) => {
+    .map((certificate, index) => {
+      const isFeatured = index === 0;
+      const featuredClasses = isFeatured
+        ? "md:col-span-2 lg:col-span-2 border-sky-500/50 shadow-[0_0_15px_rgba(14,165,233,0.3)]"
+        : "border-white/10 shadow-md";
+
       const preview = isImageFile(certificate.fileUrl)
-        ? `<img src="${certificate.fileUrl}" alt="Certificado ${certificate.title}" class="certificate-image cursor-pointer" loading="lazy" decoding="async" />`
+        ? `<img src="${certificate.fileUrl}" alt="${certificate.title}" class="w-full h-full object-cover" loading="lazy" decoding="async" />`
         : `<div class="certificate-file cursor-pointer">
             <i data-lucide="file-badge-2"></i>
             <span>${certificate.type || "PDF"}</span>
@@ -252,21 +257,20 @@ function renderCertificates() {
         : certificate.credentialUrl;
 
       return `
-        <article class="certificate-card">
-          <div class="certificate-preview cursor-pointer" data-title="${certificate.title}" data-url="${certificate.fileUrl}" aria-label="Clique para ampliar o certificado ${certificate.title}">${preview}</div>
-          <div class="certificate-content">
-            <span>${certificate.issuer}</span>
-            <h3>${certificate.title}</h3>
-            <a class="link-button" href="${targetUrl}" target="_blank" rel="noreferrer" aria-label="Ver credencial oficial de ${certificate.title} emitida por ${certificate.issuer}">
-              <i data-lucide="external-link" class="h-4 w-4"></i>
-              Ver certificado
-            </a>
+        <div class="bg-navy-900 border ${featuredClasses} rounded-xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all cursor-pointer p-4 flex flex-col justify-between cert-card" data-title="${certificate.title}" data-url="${certificate.fileUrl}">
+          <div class="overflow-hidden rounded-lg aspect-video bg-navy-950 flex items-center justify-center">
+            ${preview}
           </div>
-        </article>
+          <div class="mt-4">
+            <span class="text-xs text-sky-400 font-semibold block">${certificate.issuer}</span>
+            <h3 class="mt-1 text-base font-bold text-white text-center">${certificate.title}</h3>
+          </div>
+        </div>
       `;
     })
     .join("");
   setupScrollReveal();
+  createIconsOrFallback();
 }
 
 function showToast(message) {

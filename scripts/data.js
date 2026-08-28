@@ -89,7 +89,19 @@ export const profile = {
     }
   ],
   certificates: [
-     {
+    /* ==============================================================================
+       ADICIONE NOVOS CERTIFICADOS AQUI ABAIXO
+       Para adicionar um novo certificado, basta copiar um bloco de objeto abaixo,
+       colar nesta lista e preencher as propriedades: title, issuer, type, fileUrl e credentialUrl.
+       ============================================================================== */
+    {
+      title: "Diploma - Análise e Desenvolvimento de Sistemas",
+      issuer: "Faculdade",
+      type: "png",
+      fileUrl: "certificados/diploma.png",
+      credentialUrl: "#",
+    },
+    {
       title: "Trilha Analise de Dados e IA",
       issuer: "Curso complementar",
       type: "png",
