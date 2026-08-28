@@ -103,13 +103,13 @@ export const profile = {
       fileUrl: "certificados/analise-de-dados-e-ia.jpeg",
       credentialUrl: "#",
     },
-    // {
-    //   title: "Inglês",
-    //   issuer: "Curso complementar",
-    //   type: "png",
-    //   fileUrl: "certificados/ingles.png",
-    //   credentialUrl: "#",
-    // },
+    {
+      title: "Inglês",
+      issuer: "Curso complementar",
+      type: "png",
+      fileUrl: "certificados/ingles.png",
+      credentialUrl: "#",
+    },
     {
       title: "Trilha Alura Power BI",
       issuer: "Alura",
