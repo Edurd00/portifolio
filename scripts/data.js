@@ -90,26 +90,19 @@ export const profile = {
   ],
   certificates: [
      {
-      title: "Diploma Análies e Desenvolvimento de Sistema",
-      issuer: "Curso complementar",
-      type: "png",
-      fileUrl: "certificados/RVDD.png",
-      credentialUrl: "#",
-    },
-     {
       title: "Trilha Analise de Dados e IA",
       issuer: "Curso complementar",
       type: "png",
       fileUrl: "certificados/analise-de-dados-e-ia.jpeg",
       credentialUrl: "#",
     },
-    {
-      title: "Inglês",
-      issuer: "Curso complementar",
-      type: "png",
-      fileUrl: "certificados/ingles.png",
-      credentialUrl: "#",
-    },
+    // {
+    //   title: "Inglês",
+    //   issuer: "Curso complementar",
+    //   type: "png",
+    //   fileUrl: "certificados/ingles.png",
+    //   credentialUrl: "#",
+    // },
     {
       title: "Trilha Alura Power BI",
       issuer: "Alura",
