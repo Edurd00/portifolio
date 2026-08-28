@@ -98,7 +98,7 @@ export const profile = {
       title: "Diploma - Análise e Desenvolvimento de Sistemas",
       issuer: "Faculdade",
       type: "png",
-      fileUrl: "certificados/diploma.png",
+      fileUrl: "certificados/RVDD.png",
       credentialUrl: "#",
     },
     {
