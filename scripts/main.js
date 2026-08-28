@@ -120,49 +120,39 @@ function setupCertificatesModal() {
   const modalImage = document.querySelector("#certModalImage");
   const modalTitle = document.querySelector("#certModalTitle");
   const closeBtn = document.querySelector("#closeCertModal");
+  const certSection = document.querySelector("#certificados");
 
-  if (!modal || !certificatesGrid) return;
+  if (!modal || !certSection) return;
 
-  certificatesGrid.addEventListener("click", (e) => {
-    const preview = e.target.closest(".certificate-preview");
-    if (preview) {
-      const title = preview.getAttribute("data-title");
-      const url = preview.getAttribute("data-url");
+  certSection.addEventListener("click", (e) => {
+    const card = e.target.closest(".cert-card, .certificate-preview");
+    if (card) {
+      const img = card.querySelector("img");
+      const titleEl = card.querySelector("h3");
+      const title = card.getAttribute("data-title") || (titleEl ? titleEl.textContent : "") || (img ? img.alt : "");
+      const url = card.getAttribute("data-url") || (img ? img.src : "");
 
-      modalImage.src = url;
-      modalTitle.textContent = title;
+      if (modalImage) modalImage.src = url;
+      if (modalTitle) modalTitle.textContent = title;
 
       modal.classList.remove("hidden");
       modal.classList.add("flex");
-
-      // Force reflow
-      modal.offsetWidth;
-
-      modal.classList.remove("opacity-0");
-      modal.classList.add("opacity-100");
-      modalContainer.classList.remove("scale-95");
-      modalContainer.classList.add("scale-100");
     }
   });
 
   function closeModal() {
-    modal.classList.remove("opacity-100");
-    modal.classList.add("opacity-0");
-    modalContainer.classList.remove("scale-100");
-    modalContainer.classList.add("scale-95");
-
-    setTimeout(() => {
-      modal.classList.remove("flex");
-      modal.classList.add("hidden");
-      modalImage.src = "";
-      modalTitle.textContent = "";
-    }, 300);
+    modal.classList.remove("flex");
+    modal.classList.add("hidden");
+    if (modalImage) modalImage.src = "";
+    if (modalTitle) modalTitle.textContent = "";
   }
 
-  closeBtn.addEventListener("click", closeModal);
+  if (closeBtn) {
+    closeBtn.addEventListener("click", closeModal);
+  }
 
   modal.addEventListener("click", (e) => {
-    if (!modalContainer.contains(e.target)) {
+    if (e.target === modal || (modalContainer && !modalContainer.contains(e.target))) {
       closeModal();
     }
   });
@@ -247,6 +237,7 @@ function isImageFile(url) {
 }
 
 function renderCertificates() {
+  if (!certificatesGrid) return;
   certificatesGrid.innerHTML = profile.certificates
     .map((certificate) => {
       const preview = isImageFile(certificate.fileUrl)
