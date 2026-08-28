@@ -91,7 +91,7 @@ export const profile = {
   certificates: [
      {
       title: "Diploma Análies e Desenvolvimento de Sistema",
-      issuer: "Graduação",
+      issuer: "Curso complementar",
       type: "png",
       fileUrl: "certificados/RVDD.png",
       credentialUrl: "#",
