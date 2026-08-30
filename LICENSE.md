@@ -1,0 +1,1 @@
+Copyright (c) 2026 Luiz Eduardo Rodrigues Da Silva. Todos os direitos reservados.
