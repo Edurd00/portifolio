@@ -113,9 +113,3 @@ http://localhost:5500
 - CSS3 customizado
 - JavaScript Vanilla
 - Lucide Icons
-
-## 👤 Autor
-
-Desenvolvido por **Luiz Eduardo Rodrigues Da Silva**  
-* LinkedIn: www.linkedin.com/in/luiz-eduardo-988a451b8
-* Portfólio / Website: https://www.luizeduardodev.com.br/

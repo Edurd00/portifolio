@@ -16,7 +16,7 @@ export const profile = {
   description:
     "Sistema geoespacial robusto para validação e visualização de 12.000+ unidades eclesiásticas, com integração de grafos hierárquicos, clustering dinâmico por estados e processamento de dados em larga escala.",
   tags: ["Next.js", "TypeScript", "Leaflet", "PostgreSQL", "Superbase", "Tailwind CSS"],
-  demoUrl: "#",
+  demoUrl: "",
   codeUrl: "#",
   challenge: "A gestão de mais de 12.000 unidades físicas exigia um controle geográfico descentralizado e inconsistente, com a necessidade urgente de visualizar hierarquias corporativas complexas (coligações) em um mapa de alta precisão.",
   solution: "Desenvolvemos um ecossistema completo em Next.js com processamento de geocoding, armazenamento em Neon DB, e um front-end interativo com Leaflet. Implementamos um motor de grafos para desenhar conexões hierárquicas dinâmicas e clustering inteligente segmentado por regiões geográficas.",
@@ -89,7 +89,19 @@ export const profile = {
     }
   ],
   certificates: [
-     {
+    /* ==============================================================================
+       ADICIONE NOVOS CERTIFICADOS AQUI ABAIXO
+       Para adicionar um novo certificado, basta copiar um bloco de objeto abaixo,
+       colar nesta lista e preencher as propriedades: title, issuer, type, fileUrl e credentialUrl.
+       ============================================================================== */
+    {
+      title: "Diploma - Análise e Desenvolvimento de Sistemas",
+      issuer: "Faculdade",
+      type: "png",
+      fileUrl: "certificados/RVDD.png",
+      credentialUrl: "#",
+    },
+    {
       title: "Trilha Analise de Dados e IA",
       issuer: "Curso complementar",
       type: "png",
