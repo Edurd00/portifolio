@@ -1,4 +1,6 @@
+<<<<<<< HEAD
 import { profile } from "./data.js";
+=======
 const profile = {
   // Edite estes dados sempre que quiser atualizar seus contatos, projetos ou certificados.
   contacts: [
@@ -130,7 +132,7 @@ const profile = {
     },
   ],
 };
-
+>>>>>>> 2f456482839ddf4400757202388773a59d9e95bc
 
 const projectsGrid = document.querySelector("#projectsGrid");
 const certificatesGrid = document.querySelector("#certificatesGrid");
