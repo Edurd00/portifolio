@@ -40,13 +40,13 @@ export const profile = {
       title: "Landing Page de Vendas - Catálogo Pro",
       category: "landing-page",
       description:
-        "Landing page focada unicamente na captação de leads para o sistema de Catálogo Digital, visando donos de comércios e direcionando-os diretamente para o fechamento via WhatsApp[cite: 1].",
+        "Landing page focada unicamente na captação de leads para o sistema de Catálogo Digital, visando donos de comércios e direcionando-os diretamente para o fechamento via WhatsApp.",
       tags: ["HTML5", "Tailwind CSS", "Landing Page", "Captação de Leads", "UI/UX", "Conversão B2B"],
       demoUrl: "#",
       codeUrl: "#",
       challenge: "Expandir a operação comercial do SaaS e comunicar de forma clara a pequenos empresários como eliminar comissões abusivas de até 30% de apps de delivery e resolver a confusão de mandar PDFs pesados aos clientes[cite: 1].",
-      solution: "Desenvolvimento de uma Landing Page em um repositório isolado, estruturada para receber campanhas de anúncios segmentados no Instagram e Facebook[cite: 1]. A página demonstra o ROI da ferramenta e direciona o usuário para um fechamento consultivo no WhatsApp[cite: 1].",
-      result: "Facilita a escalabilidade da operação de vendas do Catálogo Pro, educando o empresário sobre a economia imediata do sistema e convertendo o tráfego pago em leads qualificados no WhatsApp[cite: 1]."
+      solution: "Desenvolvimento de uma Landing Page em um repositório isolado, estruturada para receber campanhas de anúncios segmentados no Instagram e Facebook. A página demonstra o ROI da ferramenta e direciona o usuário para um fechamento consultivo no WhatsApp.",
+      result: "Facilita a escalabilidade da operação de vendas do Catálogo Pro, educando o empresário sobre a economia imediata do sistema e convertendo o tráfego pago em leads qualificados no WhatsApp."
     },
     {
       id: "patrimonial",
