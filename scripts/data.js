@@ -36,17 +36,17 @@ export const profile = {
       result: "Autonomia completa para gerenciar produtos, cadastros e status de pedidos instantaneamente, centralizado sob uma única arquitetura robusta."
     },
     {
-      id: "catalogo-digital-interativo",
-      title: "Catálogo Digital Interativo SaaS",
-      category: "web-app",
+      id: "landing-page-catalogo-pro",
+      title: "Landing Page de Vendas - Catálogo Pro",
+      category: "landing-page",
       description:
-        "Plataforma moderna desenvolvida para transformar a forma como pequenas e médias empresas vendem seus produtos[cite: 1]. O sistema oferece uma experiência de compra rápida e visual, consolidando o pedido e enviando-o estruturado, com valores somados, diretamente para o WhatsApp do estabelecimento[cite: 1].",
-      tags: ["React", "Tailwind CSS", "Supabase", "SaaS", "Integração WhatsApp", "UI/UX"],
-      demoUrl: "https://catalogopro-landingpage.vercel.app/",
+        "Landing page focada unicamente na captação de leads para o sistema de Catálogo Digital, visando donos de comércios e direcionando-os diretamente para o fechamento via WhatsApp[cite: 1].",
+      tags: ["HTML5", "Tailwind CSS", "Landing Page", "Captação de Leads", "UI/UX", "Conversão B2B"],
+      demoUrl: "#",
       codeUrl: "#",
-      challenge: "O modelo tradicional falha pois mandar PDFs pesados ou listas em texto no WhatsApp confunde o cliente e gera erros no atendimento[cite: 1]. Além disso, atender por aplicativos de delivery pode custar de 12% a 30% do faturamento da loja em comissões abusivas[cite: 1].",
-      solution: "Construção de uma plataforma com tecnologia de ponta usando React e Tailwind CSS no front-end, integrado à segurança do Supabase[cite: 1]. A solução conta com Layout Premium Anti-Cortes, Dashboard Administrativo Blindado e um Gerenciador Dinâmico de Opcionais adaptável para múltiplos nichos[cite: 1].",
-      result: "Eliminação de comissões de apps de entrega e organização da operação[cite: 1]. A economia líquida vai direto para o bolso do comerciante, fazendo com que o sistema se pague logo no primeiro dia de uso do mês[cite: 1]."
+      challenge: "Expandir a operação comercial do SaaS e comunicar de forma clara a pequenos empresários como eliminar comissões abusivas de até 30% de apps de delivery e resolver a confusão de mandar PDFs pesados aos clientes[cite: 1].",
+      solution: "Desenvolvimento de uma Landing Page em um repositório isolado, estruturada para receber campanhas de anúncios segmentados no Instagram e Facebook[cite: 1]. A página demonstra o ROI da ferramenta e direciona o usuário para um fechamento consultivo no WhatsApp[cite: 1].",
+      result: "Facilita a escalabilidade da operação de vendas do Catálogo Pro, educando o empresário sobre a economia imediata do sistema e convertendo o tráfego pago em leads qualificados no WhatsApp[cite: 1]."
     },
     {
       id: "patrimonial",
