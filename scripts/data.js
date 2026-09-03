@@ -8,20 +8,46 @@ export const profile = {
     { label: "E-mail", value: "luiizeduardo63@gmail.com", href: "mailto:luiizeduardo63@gmail.com", icon: "mail" },
   ],
   projects: [
- 
-  {
-  id: "Geolocalizacoes",
-  title: "Geolocalizações - Sistema GEO-VALIG",
-  category: "full-stack-web",
-  description:
-    "Sistema geoespacial robusto para validação e visualização de 12.000+ unidades eclesiásticas, com integração de grafos hierárquicos, clustering dinâmico por estados e processamento de dados em larga escala.",
-  tags: ["Next.js", "TypeScript", "Leaflet", "PostgreSQL", "Superbase", "Tailwind CSS"],
-  demoUrl: "https://geolocalizacao-portifolio.vercel.app/",
-  codeUrl: "#",
-  challenge: "A gestão de mais de 12.000 unidades físicas exigia um controle geográfico descentralizado e inconsistente, com a necessidade urgente de visualizar hierarquias corporativas complexas (coligações) em um mapa de alta precisão.",
-  solution: "Desenvolvemos um ecossistema completo em Next.js com processamento de geocoding, armazenamento em Neon DB, e um front-end interativo com Leaflet. Implementamos um motor de grafos para desenhar conexões hierárquicas dinâmicas e clustering inteligente segmentado por regiões geográficas.",
-  result: "Centralização do controle geográfico da instituição, permitindo navegação fluida entre milhares de pontos, automação no cálculo de hierarquias de coligações e suporte a operações de alta carga com processamento em lote (Bulk Upsert)."
-},
+
+    {
+      id: "Geolocalizacoes",
+      title: "Geolocalizações - Sistema GEO-VALIG",
+      category: "full-stack-web",
+      description:
+        "Sistema geoespacial robusto para validação e visualização de 12.000+ unidades eclesiásticas, com integração de grafos hierárquicos, clustering dinâmico por estados e processamento de dados em larga escala.",
+      tags: ["Next.js", "TypeScript", "Leaflet", "PostgreSQL", "Superbase", "Tailwind CSS"],
+      demoUrl: "https://geolocalizacao-portifolio.vercel.app/",
+      codeUrl: "#",
+      challenge: "A gestão de mais de 12.000 unidades físicas exigia um controle geográfico descentralizado e inconsistente, com a necessidade urgente de visualizar hierarquias corporativas complexas (coligações) em um mapa de alta precisão.",
+      solution: "Desenvolvemos um ecossistema completo em Next.js com processamento de geocoding, armazenamento em Neon DB, e um front-end interativo com Leaflet. Implementamos um motor de grafos para desenhar conexões hierárquicas dinâmicas e clustering inteligente segmentado por regiões geográficas.",
+      result: "Centralização do controle geográfico da instituição, permitindo navegação fluida entre milhares de pontos, automação no cálculo de hierarquias de coligações e suporte a operações de alta carga com processamento em lote (Bulk Upsert)."
+    },
+    {
+      id: "ecommerce-saas",
+      title: "Plataforma de E-commerce SaaS - Catalogo Pro",
+      category: "ecommerce-saas",
+      description:
+        "Sistema completo de gestão de e-commerce com painel administrativo dinâmico. Permite aos lojistas personalizarem sua identidade visual (cores, logo, banner), gerenciarem produtos, categorias e status de pedidos em tempo real. A arquitetura utiliza Supabase para persistência de dados, Tailwind CSS para design responsivo e um fluxo de gestão automatizado via banco de dados, eliminando a necessidade de configurações manuais externas.",
+      tags: ["JavaScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Vite", "Painel Administrativo"],
+      demoUrl: "https://catalogopro-pi.vercel.app/",
+      codeUrl: "#",
+      challenge: "Pequenos lojistas necessitavam de uma ferramenta dinâmica e independente para gerenciar múltiplos catálogos sem precisar lidar com integrações de código complexas.",
+      solution: "Desenvolvemos um ecossistema SaaS completo com banco de dados PostgreSQL integrado via Supabase e um painel de controle administrativo customizado com Tailwind CSS.",
+      result: "Autonomia completa para gerenciar produtos, cadastros e status de pedidos instantaneamente, centralizado sob uma única arquitetura robusta."
+    },
+    {
+      id: "catalogo-digital-interativo",
+      title: "Catálogo Digital Interativo SaaS",
+      category: "web-app",
+      description:
+        "Plataforma moderna desenvolvida para transformar a forma como pequenas e médias empresas vendem seus produtos[cite: 1]. O sistema oferece uma experiência de compra rápida e visual, consolidando o pedido e enviando-o estruturado, com valores somados, diretamente para o WhatsApp do estabelecimento[cite: 1].",
+      tags: ["React", "Tailwind CSS", "Supabase", "SaaS", "Integração WhatsApp", "UI/UX"],
+      demoUrl: "https://catalogopro-landingpage.vercel.app/",
+      codeUrl: "#",
+      challenge: "O modelo tradicional falha pois mandar PDFs pesados ou listas em texto no WhatsApp confunde o cliente e gera erros no atendimento[cite: 1]. Além disso, atender por aplicativos de delivery pode custar de 12% a 30% do faturamento da loja em comissões abusivas[cite: 1].",
+      solution: "Construção de uma plataforma com tecnologia de ponta usando React e Tailwind CSS no front-end, integrado à segurança do Supabase[cite: 1]. A solução conta com Layout Premium Anti-Cortes, Dashboard Administrativo Blindado e um Gerenciador Dinâmico de Opcionais adaptável para múltiplos nichos[cite: 1].",
+      result: "Eliminação de comissões de apps de entrega e organização da operação[cite: 1]. A economia líquida vai direto para o bolso do comerciante, fazendo com que o sistema se pague logo no primeiro dia de uso do mês[cite: 1]."
+    },
     {
       id: "patrimonial",
       title: "Sistema de Controle Patrimonial",
@@ -48,31 +74,31 @@ export const profile = {
       solution: "Formulário responsivo com máscaras automatizadas de preenchimento, validação de CPF pontual e verificação de duplicidade diretamente em uma base online do Google Sheets.",
       result: "Cadastro de novos registros unificado, limpo e à prova de falhas com relatórios prontos e acessíveis pelo celular ou computador."
     },
-       {
-  id: "anderson-streaming",
-  title: "Landing Page para Serviço de Streaming / IPTV",
-  category: "landing-page",
-  description:
-    "Landing page de alta conversão desenvolvida para serviços de streaming e IPTV, com design dark moderno, acentos em dourado, mockups interativos de telas e integração direta de vendas via WhatsApp.",
-  tags: ["HTML5", "Tailwind CSS", "JavaScript", "Landing Page", "UI/UX", "Conversão"],
-  demoUrl: "https://andersonsreaming-iptv.vercel.app/",
-  codeUrl: "#",
-  challenge: "Serviços de streaming e IPTV frequentemente enfrentam desconfiança de clientes e dificuldades na exibição de planos de assinatura, necessitando de uma interface visualmente profissional e de navegação intuitiva.",
-  solution: "Desenvolvimento de uma landing page responsiva em Tailwind CSS com tema escuro de luxo (gold glow), simuladores visuais de aplicativo para Smart TV e mobile, seção dinâmica de FAQ interativo em JS e CTAs diretos direcionando para o WhatsApp.",
-  result: "Aumento na taxa de conversão para solicitações de testes grátis, excelente velocidade de carregamento e melhoria imediata na percepção de valor e autoridade do serviço."
-},
     {
-      id: "ecommerce-saas",
-      title: "Plataforma de E-commerce SaaS Multi-Nicho",
-      category: "ecommerce-saas",
+      id: "anderson-streaming",
+      title: "Landing Page para Serviço de Streaming / IPTV",
+      category: "landing-page",
       description:
-        "Sistema completo de gestão de e-commerce com painel administrativo dinâmico. Permite aos lojistas personalizarem sua identidade visual (cores, logo, banner), gerenciarem produtos, categorias e status de pedidos em tempo real. A arquitetura utiliza Supabase para persistência de dados, Tailwind CSS para design responsivo e um fluxo de gestão automatizado via banco de dados, eliminando a necessidade de configurações manuais externas.",
-      tags: ["JavaScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Vite", "Painel Administrativo"],
-      demoUrl: "https://projeto-multi-plataforma.vercel.app/",
+        "Landing page de alta conversão desenvolvida para serviços de streaming e IPTV, com design dark moderno, acentos em dourado, mockups interativos de telas e integração direta de vendas via WhatsApp.",
+      tags: ["HTML5", "Tailwind CSS", "JavaScript", "Landing Page", "UI/UX", "Conversão"],
+      demoUrl: "https://andersonsreaming-iptv.vercel.app/",
       codeUrl: "#",
-      challenge: "Pequenos lojistas necessitavam de uma ferramenta dinâmica e independente para gerenciar múltiplos catálogos sem precisar lidar com integrações de código complexas.",
-      solution: "Desenvolvemos um ecossistema SaaS completo com banco de dados PostgreSQL integrado via Supabase e um painel de controle administrativo customizado com Tailwind CSS.",
-      result: "Autonomia completa para gerenciar produtos, cadastros e status de pedidos instantaneamente, centralizado sob uma única arquitetura robusta."
+      challenge: "Serviços de streaming e IPTV frequentemente enfrentam desconfiança de clientes e dificuldades na exibição de planos de assinatura, necessitando de uma interface visualmente profissional e de navegação intuitiva.",
+      solution: "Desenvolvimento de uma landing page responsiva em Tailwind CSS com tema escuro de luxo (gold glow), simuladores visuais de aplicativo para Smart TV e mobile, seção dinâmica de FAQ interativo em JS e CTAs diretos direcionando para o WhatsApp.",
+      result: "Aumento na taxa de conversão para solicitações de testes grátis, excelente velocidade de carregamento e melhoria imediata na percepção de valor e autoridade do serviço."
+    },
+    {
+      id: "anderson-streaming",
+      title: "Landing Page para Serviço de Streaming / IPTV",
+      category: "landing-page",
+      description:
+        "Landing page de alta conversão desenvolvida para serviços de streaming e IPTV, com design dark moderno, acentos em dourado, mockups interativos de telas e integração direta de vendas via WhatsApp.",
+      tags: ["HTML5", "Tailwind CSS", "JavaScript", "Landing Page", "UI/UX", "Conversão"],
+      demoUrl: "https://andersonsreaming-iptv.vercel.app/",
+      codeUrl: "#",
+      challenge: "Serviços de streaming e IPTV frequentemente enfrentam desconfiança de clientes e dificuldades na exibição de planos de assinatura, necessitando de uma interface visualmente profissional e de navegação intuitiva.",
+      solution: "Desenvolvimento de uma landing page responsiva em Tailwind CSS com tema escuro de luxo (gold glow), simuladores visuais de aplicativo para Smart TV e mobile, seção dinâmica de FAQ interativo em JS e CTAs diretos direcionando para o WhatsApp.",
+      result: "Aumento na taxa de conversão para solicitações de testes grátis, excelente velocidade de carregamento e melhoria imediata na percepção de valor e autoridade do serviço."
     },
     {
       id: "restaurante",
