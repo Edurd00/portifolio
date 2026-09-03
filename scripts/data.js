@@ -42,7 +42,7 @@ export const profile = {
       description:
         "Demonstração de formulário responsivo para cadastro, com validação de CPF, bloqueio de duplicidades, máscaras automáticas, feedback visual e armazenamento online.",
       tags: ["HTML5", "CSS3", "JavaScript", "Google Sheets", "Apps Script", "Responsivo"],
-      demoUrl: "https://ipda-cadastro-membros.netlify.app/",
+      demoUrl: "https://sistema-cadastro-portifolio.vercel.app/",
       codeUrl: "https://github.com/Edurd00/sistema-cadastro-membros",
       challenge: "Inconsistências no registro de membros, como CPF inválido, registros duplicados e preenchimentos confusos que afetavam as tomadas de decisões internas da instituição.",
       solution: "Formulário responsivo com máscaras automatizadas de preenchimento, validação de CPF pontual e verificação de duplicidade diretamente em uma base online do Google Sheets.",
