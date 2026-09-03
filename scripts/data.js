@@ -44,7 +44,7 @@ export const profile = {
       tags: ["HTML5", "Tailwind CSS", "Landing Page", "Captação de Leads", "UI/UX", "Conversão B2B"],
       demoUrl: "#",
       codeUrl: "#",
-      challenge: "Expandir a operação comercial do SaaS e comunicar de forma clara a pequenos empresários como eliminar comissões abusivas de até 30% de apps de delivery e resolver a confusão de mandar PDFs pesados aos clientes[cite: 1].",
+      challenge: "Expandir a operação comercial do SaaS e comunicar de forma clara a pequenos empresários como eliminar comissões abusivas de até 30% de apps de delivery e resolver a confusão de mandar PDFs pesados aos clientes.",
       solution: "Desenvolvimento de uma Landing Page em um repositório isolado, estruturada para receber campanhas de anúncios segmentados no Instagram e Facebook. A página demonstra o ROI da ferramenta e direciona o usuário para um fechamento consultivo no WhatsApp.",
       result: "Facilita a escalabilidade da operação de vendas do Catálogo Pro, educando o empresário sobre a economia imediata do sistema e convertendo o tráfego pago em leads qualificados no WhatsApp."
     },
