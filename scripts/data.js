@@ -17,7 +17,7 @@ export const profile = {
         "Sistema geoespacial robusto para validação e visualização de 12.000+ unidades eclesiásticas, com integração de grafos hierárquicos, clustering dinâmico por estados e processamento de dados em larga escala.",
       tags: ["Next.js", "TypeScript", "Leaflet", "PostgreSQL", "Superbase", "Tailwind CSS"],
       demoUrl: "https://geolocalizacao-portifolio.vercel.app/",
-      codeUrl: "#",
+      codeUrl: "https://github.com/Edurd00/geolocalizacao-portifolio",
       challenge: "A gestão de mais de 12.000 unidades físicas exigia um controle geográfico descentralizado e inconsistente, com a necessidade urgente de visualizar hierarquias corporativas complexas (coligações) em um mapa de alta precisão.",
       solution: "Desenvolvemos um ecossistema completo em Next.js com processamento de geocoding, armazenamento em Neon DB, e um front-end interativo com Leaflet. Implementamos um motor de grafos para desenhar conexões hierárquicas dinâmicas e clustering inteligente segmentado por regiões geográficas.",
       result: "Centralização do controle geográfico da instituição, permitindo navegação fluida entre milhares de pontos, automação no cálculo de hierarquias de coligações e suporte a operações de alta carga com processamento em lote (Bulk Upsert)."
@@ -30,7 +30,7 @@ export const profile = {
         "Sistema completo de gestão de e-commerce com painel administrativo dinâmico. Permite aos lojistas personalizarem sua identidade visual (cores, logo, banner), gerenciarem produtos, categorias e status de pedidos em tempo real. A arquitetura utiliza Supabase para persistência de dados, Tailwind CSS para design responsivo e um fluxo de gestão automatizado via banco de dados, eliminando a necessidade de configurações manuais externas.",
       tags: ["JavaScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Vite", "Painel Administrativo"],
       demoUrl: "https://catalogopro-pi.vercel.app/",
-      codeUrl: "#",
+      codeUrl: "https://github.com/Edurd00/catalogopro",
       challenge: "Pequenos lojistas necessitavam de uma ferramenta dinâmica e independente para gerenciar múltiplos catálogos sem precisar lidar com integrações de código complexas.",
       solution: "Desenvolvemos um ecossistema SaaS completo com banco de dados PostgreSQL integrado via Supabase e um painel de controle administrativo customizado com Tailwind CSS.",
       result: "Autonomia completa para gerenciar produtos, cadastros e status de pedidos instantaneamente, centralizado sob uma única arquitetura robusta."
@@ -43,7 +43,7 @@ export const profile = {
         "Landing page focada unicamente na captação de leads para o sistema de Catálogo Digital, visando donos de comércios e direcionando-os diretamente para o fechamento via WhatsApp.",
       tags: ["HTML5", "Tailwind CSS", "Landing Page", "Captação de Leads", "UI/UX", "Conversão B2B"],
       demoUrl: "https://catalogopro-landingpage.vercel.app/",
-      codeUrl: "#",
+      codeUrl: "https://github.com/Edurd00/landing-page-catalogo",
       challenge: "Expandir a operação comercial do SaaS e comunicar de forma clara a pequenos empresários como eliminar comissões abusivas de até 30% de apps de delivery e resolver a confusão de mandar PDFs pesados aos clientes.",
       solution: "Desenvolvimento de uma Landing Page em um repositório isolado, estruturada para receber campanhas de anúncios segmentados no Instagram e Facebook. A página demonstra o ROI da ferramenta e direciona o usuário para um fechamento consultivo no WhatsApp.",
       result: "Facilita a escalabilidade da operação de vendas do Catálogo Pro, educando o empresário sobre a economia imediata do sistema e convertendo o tráfego pago em leads qualificados no WhatsApp."
@@ -56,7 +56,7 @@ export const profile = {
         "Demonstração de formulário avançado em duas etapas para digitalizar inventário, validar dados, organizar respostas e integrar informações com Google Sheets via Apps Script.",
       tags: ["HTML5", "CSS3", "JavaScript", "Google Apps Script", "Google Sheets", "TOTVS"],
       demoUrl: "https://form-patrimonio-portifolio.vercel.app/",
-      codeUrl: "#",
+      codeUrl: "https://github.com/Edurd00/form-patrimonio-portifolio",
       challenge: "Equipes de logística e patrimônio gastavam horas com formulários em papel ou controles locais inconsistentes, gerando desorganização e perda de informações históricas no inventário.",
       solution: "Criamos um formulário web inteligente em duas etapas com validações rigorosas e integração direta via Google Apps Script para o Google Sheets, salvando as informações em tempo real e de forma segura.",
       result: "Redução de 90% no tempo de digitação de dados de inventário, eliminação de duplicidades e visualização de planilhas com relatórios unificados atualizados automaticamente."
