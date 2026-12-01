@@ -1,7 +1,7 @@
 export const profile = {
   // Edite estes dados sempre que quiser atualizar seus contatos, projetos ou certificados.
   contacts: [
-    { label: "Instagram", value: "@luiz_edurd00", href: "https://www.instagram.com/luiz_edurd00/", icon: "instagram" },
+    { label: "Instagram", value: "@luiz_eduardodev", href: "https://www.instagram.com/@luiz_eduardodev/", icon: "instagram" },
     { label: "LinkedIn", value: "/in/luiz-eduardo-988a451b8", href: "https://www.linkedin.com/in/luiz-eduardo-988a451b8/", icon: "linkedin" },
     { label: "GitHub", value: "Edurd00", href: "https://github.com/Edurd00", icon: "github" },
     { label: "WhatsApp", value: "+55 (11) 94066-2259", href: "https://wa.me/5511940662259", icon: "message-circle" },
