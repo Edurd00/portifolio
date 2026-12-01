@@ -15,7 +15,7 @@ export const profile = {
   description:
     "Plataforma web mobile-first que conecta animais resgatados a adotantes através de roteamento dinâmico direto para o WhatsApp dos voluntários responsáveis, com gestão de galerias em nuvem e suporte completo a Dark/Light Mode.",
   tags: ["Ruby on Rails", "Tailwind CSS", "PostgreSQL", "Neon DB", "Cloudinary", "Docker", "Render"],
-  demoUrl: "https://SEU-LINK-DO-RENDER.onrender.com/",
+  demoUrl: "https://resgateeadote.onrender.com/",
   codeUrl: "https://github.com/Edurd00/resgateeadote",
   challenge: "Protetores independentes e voluntários enfrentavam dispersão de anúncios em redes sociais, dificuldades para centralizar o contato direto de cada resgatador e a necessidade de operar a plataforma com custo zero de infraestrutura sem sofrer com hibernação de servidores gratuitos.",
   solution: "Desenvolvemos uma aplicação Full Stack em Ruby on Rails 7 com Tailwind CSS, focada em usabilidade mobile (cards compactos e enquadramento sem cortes para cartazes de resgate). Implementamos upload múltiplo integrado ao Cloudinary via Active Storage, roteamento dinâmico de contatos para o WhatsApp individual de cada voluntário e rotina em background (/ping) para manter alta disponibilidade no Render + Neon DB.",
